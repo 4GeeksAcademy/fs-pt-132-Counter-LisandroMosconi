@@ -1,11 +1,31 @@
-/* 
+.digit {
+    background: black;
+    color: #FCFF00;
+    font-size: 3rem;
+    padding: 20px 25px;
+    border-radius: 10px;
+    box-shadow: 0 0 15px #FCFF00;
+    font-family: monospace;
+}
 
-    You can write your own styles here...
-    
-    
-    ...Or you can use the import command to include 
-    other sylesheets into your bunde as well, e.j:
-    
-    import 'relative/path/to/stylesheet.scss';
+.bg-overlay {
+    background: rgba(0, 0, 0, 0.6);
+    backdrop-filter: blur(5px);
+}
 
-*/
+.comming {
+    color: #FCFF00;
+    font-size: 2rem;
+}
+
+.rossi {
+    color: #F42429;
+}
+
+.downNumbers {
+    color: #4CA2F5;
+}
+
+.available {
+    color: rgba(197, 197, 197, 0.6);
+}
